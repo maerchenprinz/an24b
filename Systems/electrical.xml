@@ -639,10 +639,12 @@
     <test logic="AND">
 	/an24/Electrics/CONN_RK_Akku-RK_CrewCab EQ 1
 	/an24/Electrics/RK_Akku_V GT 0.0
-	<test logic="OR">
+	/an24/Electrics/DMR-600Tl EQ 0
+	/an24/Electrics/DMR-600Tr EQ 0
+	<!--test logic="OR">
 	   /an24/Electrics/TsRUr_V LT /an24/Electrics/RK_Akku_V
 	   /an24/Electrics/AZSmain_V LT /an24/Electrics/RK_Akku_V
-	</test>
+	</test-->
     </test>
     <property value="/an24/Electrics/RK_Akku_V">/an24/Electrics/RK_CrewCab_V</property>
     <property value="4">/an24/Electrics/Distributor</property>
@@ -709,18 +711,16 @@
 <!--******************************-->
  <distributor name="AZSemerg" type="exclusive">
   <case>
-    <test logic="OR">
-	<test logic="AND">
+    <test logic="AND">
 	/an24/Electrics/CONN_RK_Akku-AZSemerg EQ 1
-	/an24/Electrics/CONN_AZSmain-AZSemerg EQ 0
-	</test>
-	<test logic="AND">
-	/an24/Electrics/CONN_RK_Akku-AZSemerg EQ 1
+	<test logic="OR">
 	/an24/Electrics/CONN_AZSmain-AZSemerg EQ 1
 	/an24/Electrics/RK_Akku_V GT /an24/Electrics/AZSmain_V
 	</test>
     </test>
     <property value="/an24/Electrics/RK_Akku_V">/an24/Electrics/AZSemerg_V</property>
+    <property value="0">/an24/Electrics/AZSmain_V</property>
+    <property value="0">/an24/Electrics/Distributor</property>
   </case>
 
   <case>
@@ -739,7 +739,7 @@
   </case>
  </distributor>
 
- <distributor name="None" type="exclusive">
+ <!--distributor name="None" type="exclusive">
   <case>
     <test logic="AND">
 	/an24/Electrics/DMR-600Tl EQ 0
@@ -755,9 +755,9 @@
 	</test>
     </test>
     <property value="0">/an24/Electrics/Distributor</property>
-    <!--property value="0.0">/an24/Electrics/AZSmain_V</property-->
+    <property value="0.0">/an24/Electrics/AZSmain_V</property>
   </case>
- </distributor>
+ </distributor-->
 
   <switch name="/an24/Electrics/RK_Navmain_V">
    <default value="0"/>

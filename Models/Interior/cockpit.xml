@@ -350,7 +350,7 @@
    <center>
    <x-m>0.0</x-m>
    <y-m>0.0</y-m>
-   <z-m>1.3317</z-m>
+   <z-m>1.0466</z-m>
   </center>
   <x-min>1.0</x-min>
   <y-min>1.0</y-min>
@@ -369,7 +369,7 @@
   <center>
     <x-m>2.068</x-m>
     <y-m>0.0</y-m>
-    <z-m>1.332</z-m>
+    <z-m>1.047</z-m>
   </center>
   <axis>
     <x>0</x>
@@ -393,7 +393,7 @@
    <center>
     <x-m>1.827</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.249</z-m>
+    <z-m>-0.036</z-m>
    </center>
     <action>
      <binding>
@@ -421,7 +421,7 @@
    <center>
     <x-m>1.827</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.249</z-m>
+    <z-m>-0.036</z-m>
    </center>
     <action>
      <binding>
@@ -468,7 +468,7 @@
   <center>
     <x-m>0.0</x-m>
     <y-m>0.309</y-m>
-    <z-m>0.145</z-m>    
+    <z-m>-0.14</z-m>    
   </center>
   <axis>
     <x>-1</x>
@@ -476,7 +476,6 @@
     <z>0</z>    
   </axis>
  </animation>
-
 
 <!--Yokes-->
 <animation>
@@ -492,7 +491,7 @@
   <center>
     <x-m>0.0</x-m>
     <y-m>-0.4738</y-m>
-    <z-m>0.8389</z-m>
+    <z-m>0.5538</z-m>
   </center>
   <axis>
     <x>-1</x>
@@ -526,10 +525,10 @@
   <axis>   
    <x1-m>2.322</x1-m>
    <y1-m>-0.635</y1-m>
-   <z1-m>0.917</z1-m>
+   <z1-m>0.6319</z1-m>
    <x2-m>2.322</x2-m>
    <y2-m>-0.636</y2-m>
-   <z2-m>0.913</z2-m>
+   <z2-m>0.6279</z2-m>
   </axis>
  </animation>
 
@@ -546,7 +545,7 @@
   <center>
     <x-m>0.0</x-m>
     <y-m>0.4738</y-m>
-    <z-m>0.8389</z-m>
+    <z-m>0.5529</z-m>
   </center>
   <axis>
     <x>-1</x>
@@ -581,7 +580,7 @@
    <center>
     <x-m>2.474</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.507</z-m>
+    <z-m>0.222</z-m>
    </center>
    <axis>
     <x>0.0</x>
@@ -614,7 +613,7 @@
   <center>
     <x-m>2.474</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.507</z-m>
+    <z-m>0.222</z-m>
   </center>
   <axis>
     <x>0</x>
@@ -631,7 +630,7 @@
    <center>
     <x-m>2.474</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.507</z-m>
+    <z-m>0.222</z-m>
    </center>
    <axis>
     <x>0.0</x>
@@ -664,7 +663,7 @@
   <center>
     <x-m>2.474</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.507</z-m>
+    <z-m>0.222</z-m>
   </center>
   <axis>
     <x>0</x>
@@ -688,7 +687,7 @@
   <center>
     <x-m>2.4802</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.6843</z-m>
+    <z-m>0.3992</z-m>
   </center>
  </animation>
 
@@ -701,7 +700,7 @@
   <center>
     <x-m>2.508</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.555</z-m>
+    <z-m>0.267</z-m>
   </center>
   <axis>
     <x>0</x>
@@ -719,7 +718,7 @@
   <center>
     <x-m>2.474</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.507</z-m>
+    <z-m>0.222</z-m>
   </center>
   <axis>
     <x>0</x>
@@ -735,7 +734,7 @@
    <center>
     <x-m>0.0</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.68</z-m>
+    <z-m>0.395</z-m>
    </center>
    <x-min>1.0</x-min>
    <y-min>1.0</y-min>
@@ -767,7 +766,7 @@
   <center>
     <x-m>2.3025</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.575</z-m>
+    <z-m>0.29</z-m>
   </center>
   <axis>
     <x>0</x>
@@ -787,7 +786,7 @@
   <offsets>
     <x-m>2.098</x-m>
     <y-m>-0.48718</y-m>
-    <z-m>0.98017</z-m>
+    <z-m>0.69507</z-m>
   </offsets>
 </model>
 
@@ -798,7 +797,7 @@
   <offsets>
     <x-m>2.1</x-m>
     <y-m>-0.538</y-m>
-    <z-m>0.911</z-m>
+    <z-m>0.6259</z-m>
     <pitch-deg>90</pitch-deg>
   </offsets>
 </model>
@@ -810,7 +809,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.5977</y-m>
-    <z-m>0.769</z-m>
+    <z-m>0.4839</z-m>
   </offsets>
 </model>
 
@@ -820,7 +819,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.5977</y-m>
-    <z-m>0.769</z-m>
+    <z-m>0.4839</z-m>
   </offsets>
 </model>
 
@@ -831,7 +830,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.6907</y-m>
-    <z-m>0.9321</z-m>
+    <z-m>0.647</z-m>
   </offsets>
 </model>
 
@@ -841,7 +840,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.6907</y-m>
-    <z-m>0.9321</z-m>
+    <z-m>0.647</z-m>
   </offsets>
 </model>
 
@@ -852,7 +851,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.6906</y-m>
-    <z-m>0.8383</z-m>
+    <z-m>0.5532</z-m>
   </offsets>
 </model>
 
@@ -862,7 +861,7 @@
   <offsets>
     <x-m>2.099</x-m>
     <y-m>-0.7206</y-m>
-    <z-m>0.8783</z-m>
+    <z-m>0.5932</z-m>
     <roll-deg>35</roll-deg>
   </offsets>
 </model>
@@ -873,7 +872,7 @@
   <offsets>
     <x-m>2.099</x-m>
     <y-m>-0.6606</y-m>
-    <z-m>0.8783</z-m>
+    <z-m>0.5932</z-m>
     <roll-deg>-35</roll-deg>
   </offsets>
 </model>
@@ -884,7 +883,7 @@
   <offsets>
     <x-m>2.099</x-m>
     <y-m>-0.785</y-m>
-    <z-m>0.755</z-m>
+    <z-m>0.47</z-m>
   </offsets>
 </model>
 
@@ -894,7 +893,7 @@
   <offsets>
     <x-m>2.099</x-m>
     <y-m>-0.80</y-m>
-    <z-m>0.79</z-m>
+    <z-m>0.505</z-m>
     <roll-deg>20</roll-deg>
   </offsets>
 </model>
@@ -905,7 +904,7 @@
   <offsets>
     <x-m>2.099</x-m>
     <y-m>-0.77</y-m>
-    <z-m>0.79</z-m>
+    <z-m>0.505</z-m>
     <roll-deg>-20</roll-deg>
   </offsets>
 </model>
@@ -916,7 +915,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.7628</y-m>
-    <z-m>0.8275</z-m>
+    <z-m>0.5424</z-m>
   </offsets>
 </model>
 
@@ -926,7 +925,7 @@
   <offsets>
     <x-m>2.1</x-m>
     <y-m>-0.756</y-m>
-    <z-m>0.88</z-m>
+    <z-m>0.595</z-m>
   </offsets>
 </model>
 
@@ -937,7 +936,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.5974</y-m>
-    <z-m>0.9744</z-m>
+    <z-m>0.6893</z-m>
   </offsets>
 </model>
 
@@ -947,7 +946,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.5974</y-m>
-    <z-m>0.9744</z-m>
+    <z-m>0.6893</z-m>
   </offsets>
 </model>
 
@@ -958,7 +957,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.5978</y-m>
-    <z-m>0.8786</z-m>
+    <z-m>0.5935</z-m>
   </offsets>
 </model>
 
@@ -968,7 +967,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.5978</y-m>
-    <z-m>0.8786</z-m>
+    <z-m>0.5935</z-m>
   </offsets>
 </model>
 
@@ -979,7 +978,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.6975</y-m>
-    <z-m>0.755</z-m>
+    <z-m>0.47</z-m>
   </offsets>
 </model>
 
@@ -992,7 +991,7 @@
   <offsets>
     <x-m>2.093</x-m>
     <y-m>-0.235</y-m>
-    <z-m>0.8076</z-m>
+    <z-m>0.5225</z-m>
   </offsets>
 </model>
 
@@ -1002,7 +1001,7 @@
   <offsets>
     <x-m>2.093</x-m>
     <y-m>-0.203</y-m>
-    <z-m>0.846</z-m>
+    <z-m>0.561</z-m>
   </offsets>
 </model>
 
@@ -1012,7 +1011,7 @@
   <offsets>
     <x-m>2.093</x-m>
     <y-m>-0.267</y-m>
-    <z-m>0.846</z-m>
+    <z-m>0.561</z-m>
   </offsets>
 </model>
 
@@ -1023,7 +1022,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.0543</y-m>
-    <z-m>0.9385</z-m>
+    <z-m>0.6534</z-m>
   </offsets>
 </model>
 
@@ -1033,7 +1032,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.0543</y-m>
-    <z-m>0.9385</z-m>
+    <z-m>0.6534</z-m>
   </offsets>
 </model>
 
@@ -1044,7 +1043,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.0323</y-m>
-    <z-m>0.9385</z-m>
+    <z-m>0.6534</z-m>
   </offsets>
 </model>
 
@@ -1054,7 +1053,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.0323</y-m>
-    <z-m>0.9385</z-m>
+    <z-m>0.6534</z-m>
   </offsets>
 </model>
 
@@ -1065,7 +1064,7 @@
   <offsets>
     <x-m>2.092</x-m>
     <y-m>-0.0176</y-m>
-    <z-m>0.8556</z-m>
+    <z-m>0.5705</z-m>
   </offsets>
 </model>
 
@@ -1075,7 +1074,7 @@
   <offsets>
     <x-m>2.092</x-m>
     <y-m>-0.0176</y-m>
-    <z-m>0.8856</z-m>
+    <z-m>0.6</z-m>
   </offsets>
 </model>
 
@@ -1085,7 +1084,7 @@
   <offsets>
     <x-m>2.092</x-m>
     <y-m>0.0311</y-m>
-    <z-m>0.8556</z-m>
+    <z-m>0.5705</z-m>
   </offsets>
 </model>
 
@@ -1095,7 +1094,7 @@
   <offsets>
     <x-m>2.092</x-m>
     <y-m>0.0311</y-m>
-    <z-m>0.8856</z-m>
+    <z-m>0.6</z-m>
   </offsets>
 </model>
 
@@ -1106,7 +1105,7 @@
   <offsets>
     <x-m>2.094</x-m>
     <y-m>-0.3851</y-m>
-    <z-m>0.811</z-m>
+    <z-m>0.526</z-m>
   </offsets>
 </model>
 
@@ -1116,7 +1115,7 @@
   <offsets>
     <x-m>2.094</x-m>
     <y-m>-0.3851</y-m>
-    <z-m>0.841</z-m>
+    <z-m>0.556</z-m>
   </offsets>
 </model>
 
@@ -1127,7 +1126,7 @@
   <offsets>
     <x-m>2.092</x-m>
     <y-m>-0.3256</y-m>
-    <z-m>0.8191</z-m>
+    <z-m>0.534</z-m>
   </offsets>
 </model>
 
@@ -1137,7 +1136,7 @@
   <offsets>
     <x-m>2.092</x-m>
     <y-m>-0.31</y-m>
-    <z-m>0.847</z-m>
+    <z-m>0.564</z-m>
   </offsets>
 </model>
 
@@ -1148,7 +1147,7 @@
   <offsets>
     <x-m>2.092</x-m>
     <y-m>-0.3989</y-m>
-    <z-m>0.7384</z-m>
+    <z-m>0.4533</z-m>
   </offsets>
 </model>
 
@@ -1158,7 +1157,7 @@
   <offsets>
     <x-m>2.092</x-m>
     <y-m>-0.3789</y-m>
-    <z-m>0.7684</z-m>
+    <z-m>0.4833</z-m>
   </offsets>
 </model>
 
@@ -1169,7 +1168,7 @@
   <offsets>
     <x-m>2.1</x-m>
     <y-m>0.15</y-m>
-    <z-m>0.874</z-m>
+    <z-m>0.589</z-m>
   </offsets>
 </model>
 
@@ -1180,7 +1179,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.1339</y-m>
-    <z-m>0.7769</z-m>
+    <z-m>0.4918</z-m>
   </offsets>
 </model>
 
@@ -1190,7 +1189,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.1339</y-m>
-    <z-m>0.7769</z-m>
+    <z-m>0.4918</z-m>
   </offsets>
 </model>
 
@@ -1201,7 +1200,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.151</y-m>
-    <z-m>0.8559</z-m>
+    <z-m>0.5708</z-m>
   </offsets>
 </model>
 
@@ -1211,7 +1210,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.151</y-m>
-    <z-m>0.8559</z-m>
+    <z-m>0.5708</z-m>
   </offsets>
 </model>
 
@@ -1222,7 +1221,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.07854</y-m>
-    <z-m>0.8559</z-m>
+    <z-m>0.5708</z-m>
   </offsets>
 </model>
 
@@ -1232,7 +1231,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.07854</y-m>
-    <z-m>0.8559</z-m>
+    <z-m>0.5708</z-m>
   </offsets>
 </model>
 
@@ -1243,7 +1242,7 @@
   <offsets>
     <x-m>2.035</x-m>
     <y-m>0.0</y-m>
-    <z-m>1.255</z-m>
+    <z-m>0.97</z-m>
   </offsets>
 </model>
 
@@ -1254,7 +1253,7 @@
   <offsets>
     <x-m>2.089</x-m>
     <y-m>-0.344</y-m>
-    <z-m>0.9905</z-m>
+    <z-m>0.7054</z-m>
   </offsets>
 </model>
 
@@ -1265,7 +1264,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.2669</y-m>
-    <z-m>1.0185</z-m>
+    <z-m>0.7334</z-m>
   </offsets>
 </model>
 
@@ -1275,7 +1274,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.2669</y-m>
-    <z-m>1.0185</z-m>
+    <z-m>0.7334</z-m>
   </offsets>
 </model>
 
@@ -1286,7 +1285,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.2787</y-m>
-    <z-m>0.8419</z-m>
+    <z-m>0.5568</z-m>
   </offsets>
 </model>
 
@@ -1296,7 +1295,7 @@
   <offsets>
     <x-m>2.09</x-m>
     <y-m>0.2587</y-m>
-    <z-m>0.8719</z-m>
+    <z-m>0.5868</z-m>
     <roll-deg>40</roll-deg>
   </offsets>
 </model>
@@ -1307,7 +1306,7 @@
   <offsets>
     <x-m>2.09</x-m>
     <y-m>0.2987</y-m>
-    <z-m>0.8719</z-m>
+    <z-m>0.5868</z-m>
     <roll-deg>-40</roll-deg>
   </offsets>
 </model>
@@ -1319,7 +1318,7 @@
   <offsets>
     <x-m>2.095</x-m>
     <y-m>-0.245</y-m>
-    <z-m>0.717</z-m>
+    <z-m>0.432</z-m>
   </offsets>
 </model>
 
@@ -1330,7 +1329,7 @@
   <offsets>
     <x-m>1.92</x-m>
     <y-m>0.0</y-m>
-    <z-m>1.202</z-m>
+    <z-m>0.917</z-m>
     <pitch-deg>0</pitch-deg>
   </offsets>
 </model>
@@ -1342,7 +1341,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.0472</y-m>
-    <z-m>0.7769</z-m>
+    <z-m>0.4918</z-m>
   </offsets>
 </model>
 
@@ -1352,7 +1351,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.0472</y-m>
-    <z-m>0.7769</z-m>
+    <z-m>0.4918</z-m>
   </offsets>
 </model>
 
@@ -1362,7 +1361,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.03923</y-m>
-    <z-m>0.7769</z-m>
+    <z-m>0.4918</z-m>
   </offsets>
 </model>
 
@@ -1372,7 +1371,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.03923</y-m>
-    <z-m>0.7769</z-m>
+    <z-m>0.4918</z-m>
   </offsets>
 </model>
 
@@ -1383,7 +1382,7 @@
   <offsets>
     <x-m>2.091</x-m>
     <y-m>-0.249</y-m>
-    <z-m>0.991</z-m>
+    <z-m>0.7059</z-m>
   </offsets>
 </model>
 
@@ -1394,7 +1393,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.249</y-m>
-    <z-m>0.901</z-m>
+    <z-m>0.6159</z-m>
   </offsets>
 </model>
 
@@ -1404,7 +1403,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.249</y-m>
-    <z-m>0.901</z-m>
+    <z-m>0.6159</z-m>
   </offsets>
 </model>
 
@@ -1416,7 +1415,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.3441</y-m>
-    <z-m>0.901</z-m>
+    <z-m>0.6159</z-m>
   </offsets>
 </model>
 
@@ -1426,7 +1425,7 @@
   <offsets>
     <x-m>2.09</x-m>
     <y-m>-0.3441</y-m>
-    <z-m>0.901</z-m>
+    <z-m>0.6159</z-m>
   </offsets>
 </model>
 
@@ -1437,7 +1436,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.1407</y-m>
-    <z-m>0.9385</z-m>
+    <z-m>0.6534</z-m>
   </offsets>
 </model>
 
@@ -1447,7 +1446,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>-0.1407</y-m>
-    <z-m>0.9385</z-m>
+    <z-m>0.6534</z-m>
   </offsets>
 </model>
 
@@ -1458,7 +1457,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.3005</y-m>
-    <z-m>0.7526</z-m>
+    <z-m>0.4675</z-m>
   </offsets>
 </model>
 
@@ -1468,7 +1467,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.3005</y-m>
-    <z-m>0.7526</z-m>
+    <z-m>0.4675</z-m>
   </offsets>
 </model>
 
@@ -1479,7 +1478,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.3871</y-m>
-    <z-m>0.7626</z-m>
+    <z-m>0.4775</z-m>
   </offsets>
 </model>
 
@@ -1489,7 +1488,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.3871</y-m>
-    <z-m>0.7626</z-m>
+    <z-m>0.4775</z-m>
   </offsets>
 </model>
 
@@ -1500,7 +1499,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.3542</y-m>
-    <z-m>0.9302</z-m>
+    <z-m>0.6451</z-m>
   </offsets>
 </model>
 
@@ -1510,7 +1509,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.3542</y-m>
-    <z-m>0.9302</z-m>
+    <z-m>0.6451</z-m>
   </offsets>
 </model>
 
@@ -1521,7 +1520,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.2124</y-m>
-    <z-m>0.764</z-m>
+    <z-m>0.4789</z-m>
   </offsets>
 </model>
 
@@ -1531,7 +1530,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.2124</y-m>
-    <z-m>0.764</z-m>
+    <z-m>0.4789</z-m>
   </offsets>
 </model>
 
@@ -1542,7 +1541,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.3542</y-m>
-    <z-m>1.0185</z-m>
+    <z-m>0.7334</z-m>
   </offsets>
 </model>
 
@@ -1552,7 +1551,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.3542</y-m>
-    <z-m>1.0185</z-m>
+    <z-m>0.7334</z-m>
   </offsets>
 </model>
 
@@ -1563,7 +1562,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.1269</y-m>
-    <z-m>0.764</z-m>
+    <z-m>0.4789</z-m>
   </offsets>
 </model>
 
@@ -1573,7 +1572,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.1269</y-m>
-    <z-m>0.764</z-m>
+    <z-m>0.4789</z-m>
   </offsets>
 </model>
 
@@ -1584,7 +1583,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.2668</y-m>
-    <z-m>0.9302</z-m>
+    <z-m>0.6451</z-m>
   </offsets>
 </model>
 
@@ -1594,7 +1593,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.2668</y-m>
-    <z-m>0.9302</z-m>
+    <z-m>0.6451</z-m>
   </offsets>
 </model>
 
@@ -1605,7 +1604,7 @@
   <offsets>
     <x-m>2.088</x-m>
     <y-m>0.3489</y-m>
-    <z-m>0.8419</z-m>
+    <z-m>0.5568</z-m>
   </offsets>
 </model>
 
@@ -1615,7 +1614,7 @@
   <offsets>
     <x-m>2.09</x-m>
     <y-m>0.3339</y-m>
-    <z-m>0.8719</z-m>
+    <z-m>0.5868</z-m>
     <roll-deg>30</roll-deg>
   </offsets>
 </model>
@@ -1626,7 +1625,7 @@
   <offsets>
     <x-m>2.09</x-m>
     <y-m>0.3639</y-m>
-    <z-m>0.8719</z-m>
+    <z-m>0.5868</z-m>
     <roll-deg>-30</roll-deg>
   </offsets>
 </model>
@@ -1638,7 +1637,7 @@
   <offsets>
     <x-m>2.111</x-m>
     <y-m>0.303</y-m>
-    <z-m>0.6504</z-m>
+    <z-m>0.3653</z-m>
     <pitch-deg>-25</pitch-deg>
   </offsets>
 </model>
@@ -1652,7 +1651,7 @@
   <offsets>
     <x-m>2.1</x-m>
     <y-m>0.7209</y-m>
-    <z-m>0.8688</z-m>
+    <z-m>0.5837</z-m>
     <roll-deg>40</roll-deg>
   </offsets>
 </model>
@@ -1664,7 +1663,7 @@
   <offsets>
     <x-m>2.098</x-m>
     <y-m>0.48764</y-m>
-    <z-m>0.98017</z-m>
+    <z-m>0.6951</z-m>
   </offsets>
 </model>
 
@@ -1675,7 +1674,7 @@
   <offsets>
     <x-m>2.1</x-m>
     <y-m>0.538</y-m>
-    <z-m>0.911</z-m>
+    <z-m>0.626</z-m>
     <pitch-deg>90</pitch-deg>
   </offsets>
 </model>
@@ -1687,7 +1686,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>0.6005</y-m>
-    <z-m>0.9665</z-m>
+    <z-m>0.6814</z-m>
   </offsets>
 </model>
 
@@ -1698,7 +1697,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>0.8111</y-m>
-    <z-m>0.8002</z-m>
+    <z-m>0.515</z-m>
   </offsets>
 </model>
 
@@ -1708,7 +1707,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>0.8111</y-m>
-    <z-m>0.795</z-m>
+    <z-m>0.51</z-m>
   </offsets>
 </model>
 
@@ -1719,7 +1718,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>0.6</y-m>
-    <z-m>0.87</z-m>
+    <z-m>0.585</z-m>
   </offsets>
 </model>
 
@@ -1729,7 +1728,7 @@
   <offsets>
     <x-m>2.096</x-m>
     <y-m>0.6</y-m>
-    <z-m>0.87</z-m>
+    <z-m>0.585</z-m>
   </offsets>
 </model>
 
@@ -1740,7 +1739,7 @@
   <offsets>
     <x-m>2.1</x-m>
     <y-m>0.6733</y-m>
-    <z-m>0.9741</z-m>
+    <z-m>0.689</z-m>
   </offsets>
 </model>
 
@@ -1753,7 +1752,7 @@
   <offsets>
     <x-m>2.771</x-m>
     <y-m>-1.021</y-m>
-    <z-m>0.728</z-m>
+    <z-m>0.443</z-m>
     <heading-deg>82</heading-deg>
   </offsets>
 </model>
@@ -1765,7 +1764,7 @@
   <offsets>
     <x-m>2.463</x-m>
     <y-m>-0.971</y-m>
-    <z-m>0.7075</z-m>
+    <z-m>0.4224</z-m>
     <heading-deg>82</heading-deg>
   </offsets>
 </model>
@@ -1777,7 +1776,7 @@
   <offsets>
     <x-m>2.262</x-m>
     <y-m>-0.949</y-m>
-    <z-m>0.6712</z-m>
+    <z-m>0.3861</z-m>
     <heading-deg>82</heading-deg>
   </offsets>
 </model>
@@ -1789,7 +1788,7 @@
   <offsets>
     <x-m>2.2945</x-m>
     <y-m>-0.95</y-m>
-    <z-m>0.5662</z-m>
+    <z-m>0.2811</z-m>
     <heading-deg>82</heading-deg>
   </offsets>
 </model>
@@ -1801,7 +1800,7 @@
   <offsets>
     <x-m>2.3737</x-m>
     <y-m>-0.959</y-m>
-    <z-m>0.5662</z-m>
+    <z-m>0.2811</z-m>
     <heading-deg>82</heading-deg>
   </offsets>
 </model>
@@ -1813,7 +1812,7 @@
   <offsets>
     <x-m>2.616</x-m>
     <y-m>-0.997</y-m>
-    <z-m>0.5676</z-m>
+    <z-m>0.2825</z-m>
     <heading-deg>82</heading-deg>
   </offsets>
 </model>
@@ -1825,7 +1824,7 @@
   <offsets>
     <x-m>2.5485</x-m>
     <y-m>-0.981</y-m>
-    <z-m>0.5437</z-m>
+    <z-m>0.2586</z-m>
     <heading-deg>82</heading-deg>
   </offsets>
 </model>
@@ -1837,7 +1836,7 @@
   <offsets>
     <x-m>2.465</x-m>
     <y-m>-0.985</y-m>
-    <z-m>0.565</z-m>
+    <z-m>0.28</z-m>
     <heading-deg>82</heading-deg>
   </offsets>
 </model>
@@ -1849,7 +1848,7 @@
   <offsets>
     <x-m>2.44</x-m>
     <y-m>-0.83</y-m>
-    <z-m>0.467</z-m>
+    <z-m>0.182</z-m>
     <heading-deg>176</heading-deg>
   </offsets>
 </model>
@@ -1863,7 +1862,7 @@
   <offsets>
     <x-m>2.645</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.59</z-m>
+    <z-m>0.305</z-m>
   </offsets>
 </model>
 
@@ -1874,7 +1873,7 @@
   <offsets>
     <x-m>2.1914</x-m>
     <y-m>-0.0456</y-m>
-    <z-m>0.5997</z-m>
+    <z-m>0.3146</z-m>
     <pitch-deg>-70</pitch-deg>
   </offsets>
 </model>
@@ -1888,7 +1887,7 @@
   <offsets>
     <x-m>2.5618</x-m>
     <y-m>0.9189</y-m>
-    <z-m>0.458</z-m>
+    <z-m>0.173</z-m>
   </offsets>
 </model>
 
@@ -1899,7 +1898,7 @@
   <offsets>
     <x-m>2.7</x-m>
     <y-m>1.02</y-m>
-    <z-m>0.68</z-m>
+    <z-m>0.395</z-m>
     <heading-deg>10.5</heading-deg>
   </offsets>
 </model>
@@ -1911,7 +1910,7 @@
   <offsets>
     <x-m>2.179</x-m>
     <y-m>0.928</y-m>
-    <z-m>0.64</z-m>
+    <z-m>0.355</z-m>
     <heading-deg>-79.5</heading-deg>
   </offsets>
 </model>
@@ -1923,7 +1922,7 @@
   <offsets>
     <x-m>2.475</x-m>
     <y-m>0.984</y-m>
-    <z-m>0.69</z-m>
+    <z-m>0.405</z-m>
     <heading-deg>-79.5</heading-deg>
   </offsets>
 </model>
@@ -1935,7 +1934,7 @@
   <offsets>
     <x-m>2.487</x-m>
     <y-m>0.99</y-m>
-    <z-m>0.5651</z-m>
+    <z-m>0.28</z-m>
     <heading-deg>-79.5</heading-deg>
   </offsets>
 </model>
@@ -1947,7 +1946,7 @@
   <offsets>
     <x-m>2.324</x-m>
     <y-m>0.95</y-m>
-    <z-m>0.617</z-m>
+    <z-m>0.332</z-m>
     <heading-deg>-79.5</heading-deg>
   </offsets>
 </model>
@@ -1960,7 +1959,7 @@
     <heading-deg>10.5</heading-deg>
     <x-m>2.2698</x-m>
     <y-m>0.8741</y-m>
-    <z-m>0.523</z-m>
+    <z-m>0.2379</z-m>
   </offsets>
 </model>
 
@@ -1969,7 +1968,7 @@
   <offsets>
     <x-m>2.3965</x-m>
     <y-m>0.969</y-m>
-    <z-m>0.74</z-m>
+    <z-m>0.455</z-m>
     <heading-deg>-79.5</heading-deg>
   </offsets>
 </model>
@@ -1982,7 +1981,7 @@
     <heading-deg>10.5</heading-deg>
     <x-m>2.77</x-m>
     <y-m>0.945</y-m>
-    <z-m>0.49</z-m>
+    <z-m>0.205</z-m>
   </offsets>
 </model>
 
@@ -1994,7 +1993,7 @@
     <heading-deg>10.5</heading-deg>
     <x-m>2.681</x-m>
     <y-m>1.02</y-m>
-    <z-m>0.588</z-m>
+    <z-m>0.303</z-m>
   </offsets>
 </model>
 
@@ -2008,7 +2007,7 @@
   <offsets>
     <x-m>2.294</x-m>
     <y-m>-0.51</y-m>
-    <z-m>1.35</z-m>
+    <z-m>1.065</z-m>
     <heading-deg>42</heading-deg>
     <pitch-deg>30</pitch-deg>
     <roll-deg>3</roll-deg>
@@ -2022,7 +2021,7 @@
   <offsets>
     <x-m>2.294</x-m>
     <y-m>0.51</y-m>
-    <z-m>1.36</z-m>
+    <z-m>1.075</z-m>
     <heading-deg>-42</heading-deg>
     <pitch-deg>30</pitch-deg>
     <roll-deg>-3</roll-deg>
@@ -2062,7 +2061,7 @@
   <offsets>
     <x-m>2.662</x-m>
     <y-m>-0.186</y-m>
-    <z-m>1.393</z-m>
+    <z-m>1.108</z-m>
     <pitch-deg>169.5</pitch-deg>
   </offsets>
  </model>
@@ -2079,7 +2078,7 @@
   <offsets>
     <x-m>2.804</x-m>
     <y-m>-0.2289</y-m>
-    <z-m>1.416</z-m>
+    <z-m>1.131</z-m>
     <pitch-deg>79.5</pitch-deg>
   </offsets>
  </model>
@@ -2096,7 +2095,7 @@
   <offsets>
     <x-m>2.795</x-m>
     <y-m>-0.2875</y-m>
-    <z-m>1.416</z-m>
+    <z-m>1.131</z-m>
     <pitch-deg>79.5</pitch-deg>
   </offsets>
  </model>
@@ -2108,7 +2107,7 @@
   <offsets>
     <x-m>3.025</x-m>
     <y-m>-0.42</y-m>
-    <z-m>1.463</z-m>
+    <z-m>1.178</z-m>
     <pitch-deg>79.5</pitch-deg>
   </offsets>
  </model>
@@ -2125,7 +2124,7 @@
   <offsets>
     <x-m>2.989</x-m>
     <y-m>-0.245</y-m>
-    <z-m>1.45</z-m>
+    <z-m>1.165</z-m>
     <pitch-deg>169.5</pitch-deg>
   </offsets>
  </model>
@@ -2142,7 +2141,7 @@
   <offsets>
     <x-m>2.989</x-m>
     <y-m>0.424</y-m>
-    <z-m>1.462</z-m>
+    <z-m>1.177</z-m>
     <pitch-deg>169.5</pitch-deg>
   </offsets>
  </model>
@@ -2160,7 +2159,7 @@
   <offsets>
     <x-m>3.0117</x-m>
     <y-m>-0.0891</y-m>
-    <z-m>1.45</z-m>
+    <z-m>1.165</z-m>
     <pitch-deg>79.5</pitch-deg>
   </offsets>
  </model>
@@ -2178,7 +2177,7 @@
   <offsets>
     <x-m>3.01</x-m>
     <y-m>-0.133</y-m>
-    <z-m>1.4495</z-m>
+    <z-m>1.1644</z-m>
     <pitch-deg>-10.5</pitch-deg>
   </offsets>
 </model>
@@ -2195,7 +2194,7 @@
   <offsets>
     <x-m>2.9</x-m>
     <y-m>-0.065</y-m>
-    <z-m>1.4296</z-m>
+    <z-m>1.1445</z-m>
     <pitch-deg>-10.5</pitch-deg>
   </offsets>
 </model>
@@ -2212,7 +2211,7 @@
   <offsets>
     <x-m>2.915</x-m>
     <y-m>-0.173</y-m>
-    <z-m>1.4285</z-m>
+    <z-m>1.1434</z-m>
     <pitch-deg>-10.5</pitch-deg>
   </offsets>
 </model>
@@ -2229,7 +2228,7 @@
   <offsets>
     <x-m>2.82</x-m>
     <y-m>-0.21</y-m>
-    <z-m>1.417</z-m>
+    <z-m>1.132</z-m>
     <pitch-deg>-10.5</pitch-deg>
   </offsets>
 </model>
@@ -2246,7 +2245,7 @@
   <offsets>
     <x-m>2.82</x-m>
     <y-m>-0.125</y-m>
-    <z-m>1.417</z-m>
+    <z-m>1.132</z-m>
     <pitch-deg>-10.5</pitch-deg>
   </offsets>
 </model>
@@ -2263,7 +2262,7 @@
   <offsets>
     <x-m>3.014</x-m>
     <y-m>-0.2315</y-m>
-    <z-m>1.452</z-m>
+    <z-m>1.167</z-m>
     <pitch-deg>169.5</pitch-deg>
   </offsets>
 </model>
@@ -2280,7 +2279,7 @@
   <offsets>
     <x-m>2.79</x-m>
     <y-m>-0.047</y-m>
-    <z-m>1.41</z-m>
+    <z-m>1.125</z-m>
     <pitch-deg>169.5</pitch-deg>
   </offsets>
 </model>
@@ -2292,7 +2291,7 @@
   <offsets>
     <x-m>2.4068</x-m>
     <y-m>0.0</y-m>
-    <z-m>1.357</z-m>
+    <z-m>1.072</z-m>
     <pitch-deg>70</pitch-deg>
   </offsets>
 </model>
@@ -2377,7 +2376,7 @@
   <offsets>
     <x-m>2.438</x-m>
     <y-m>-0.144</y-m>
-    <z-m>1.368</z-m>
+    <z-m>1.083</z-m>
     <pitch-deg>-20</pitch-deg>
   </offsets>
 </model>
@@ -2394,7 +2393,7 @@
   <offsets>
     <x-m>2.438</x-m>
     <y-m>0.144</y-m>
-    <z-m>1.368</z-m>
+    <z-m>1.083</z-m>
     <pitch-deg>-20</pitch-deg>
   </offsets>
 </model>
@@ -2412,7 +2411,7 @@
   <offsets>
     <x-m>2.3958</x-m>
     <y-m>-0.2535</y-m>
-    <z-m>1.354</z-m>
+    <z-m>1.069</z-m>
     <pitch-deg>58</pitch-deg>
   </offsets>
 </model>
@@ -2429,7 +2428,7 @@
   <offsets>
     <x-m>2.3958</x-m>
     <y-m>0.2535</y-m>
-    <z-m>1.354</z-m>
+    <z-m>1.069</z-m>
     <pitch-deg>58</pitch-deg>
   </offsets>
 </model>
@@ -2446,7 +2445,7 @@
   <offsets>
     <x-m>2.337</x-m>
     <y-m>-0.1925</y-m>
-    <z-m>1.336</z-m>
+    <z-m>1.051</z-m>
     <pitch-deg>70</pitch-deg>
   </offsets>
 </model>
@@ -2463,7 +2462,7 @@
   <offsets>
     <x-m>2.337</x-m>
     <y-m>-0.1554</y-m>
-    <z-m>1.336</z-m>
+    <z-m>1.051</z-m>
     <pitch-deg>70</pitch-deg>
   </offsets>
 </model>
@@ -2480,7 +2479,7 @@
   <offsets>
     <x-m>2.337</x-m>
     <y-m>0.1925</y-m>
-    <z-m>1.336</z-m>
+    <z-m>1.051</z-m>
     <pitch-deg>70</pitch-deg>
   </offsets>
 </model>
@@ -2497,7 +2496,7 @@
   <offsets>
     <x-m>2.337</x-m>
     <y-m>0.1554</y-m>
-    <z-m>1.336</z-m>
+    <z-m>1.051</z-m>
     <pitch-deg>70</pitch-deg>
   </offsets>
 </model>
@@ -2516,7 +2515,7 @@
   <offsets>
     <x-m>2.3958</x-m>
     <y-m>-0.2335</y-m>
-    <z-m>1.354</z-m>
+    <z-m>1.069</z-m>
     <pitch-deg>58</pitch-deg>
   </offsets>
 </model>
@@ -2533,7 +2532,7 @@
   <offsets>
     <x-m>2.3958</x-m>
     <y-m>0.2335</y-m>
-    <z-m>1.354</z-m>
+    <z-m>1.069</z-m>
     <pitch-deg>58</pitch-deg>
   </offsets>
 </model>
@@ -2550,7 +2549,7 @@
   <offsets>
     <x-m>2.4085</x-m>
     <y-m>-0.1551</y-m>
-    <z-m>1.363</z-m>
+    <z-m>1.078</z-m>
     <pitch-deg>70</pitch-deg>
   </offsets>
 </model>
@@ -2567,7 +2566,7 @@
   <offsets>
     <x-m>2.4085</x-m>
     <y-m>-0.1182</y-m>
-    <z-m>1.363</z-m>
+    <z-m>1.078</z-m>
     <pitch-deg>70</pitch-deg>
   </offsets>
 </model>
@@ -2584,7 +2583,7 @@
   <offsets>
     <x-m>2.4085</x-m>
     <y-m>0.1551</y-m>
-    <z-m>1.363</z-m>
+    <z-m>1.078</z-m>
     <pitch-deg>70</pitch-deg>
   </offsets>
 </model>
@@ -2601,7 +2600,7 @@
   <offsets>
     <x-m>2.4085</x-m>
     <y-m>0.1182</y-m>
-    <z-m>1.363</z-m>
+    <z-m>1.078</z-m>
     <pitch-deg>70</pitch-deg>
   </offsets>
 </model>
@@ -2613,7 +2612,7 @@
   <offsets>
     <x-m>2.215</x-m>
     <y-m>0.0</y-m>
-    <z-m>1.29</z-m>
+    <z-m>1.005</z-m>
     <pitch-deg>60</pitch-deg>
   </offsets>
 </model>
@@ -2763,7 +2762,7 @@
   <center>
     <x-m>2.449</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.5653</z-m>
+    <z-m>0.2802</z-m>
   </center>
   <axis>
     <x>0</x>
@@ -2782,7 +2781,7 @@
    <center>
     <x-m>2.57</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.29</z-m>
+    <z-m>0.005</z-m>
    </center>
    <axis>
     <x>0</x>
@@ -2821,7 +2820,7 @@
    <center>
     <x-m>2.57</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.29</z-m>
+    <z-m>0.005</z-m>
    </center>
    <axis>
     <x>0</x>
@@ -2889,7 +2888,7 @@
   <center>
     <x-m>2.2</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.196</z-m>
+    <z-m>-0.0891</z-m>
   </center>
   <axis>
     <x>0</x>
@@ -2964,13 +2963,39 @@
   <center>
     <x-m>0.0</x-m>
     <y-m>0.0</y-m>
-    <z-m>-0.013</z-m>
+    <z-m>-0.2981</z-m>
   </center>
   <axis>
     <x>1</x>
     <y>0</y>
     <z>0</z>
   </axis>
+ </animation>
+
+<!-- Valve to connect emerg with main hydr. system -->
+ <animation>
+   <type>knob</type>
+   <object-name>ConnectValve_652600</object-name>
+   <property>an24/Hydraulics/ConnectValve_652600</property>
+   <factor>340.0</factor>
+   <axis>
+    <x1-m>2.2088</x1-m>
+    <y1-m>-0.833</y1-m>
+    <z1-m>0.2654</z1-m>
+    <x2-m>2.2035</x2-m>
+    <y2-m>-0.8326</y2-m>
+    <z2-m>0.2569</z2-m>
+   </axis>
+    <action>
+     <binding>
+      <command>property-adjust</command>
+      <property>an24/Hydraulics/ConnectValve_652600</property>
+      <factor>0.05</factor>
+      <min>0</min>
+      <max>1</max>                
+      <wrap>false</wrap>
+     </binding>
+    </action>
  </animation>
 
 <!--########################################
@@ -3046,7 +3071,7 @@
   <center>
     <x-m>2.0953</x-m>
     <y-m>0.0</y-m>
-    <z-m>0.728</z-m>
+    <z-m>0.443</z-m>
   </center>
   <axis>
     <x>0</x>

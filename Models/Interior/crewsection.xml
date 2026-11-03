@@ -197,9 +197,10 @@
   <path>Instruments/RPSN/block4sh.xml</path>
   <offsets>
     <x-m>3.43</x-m>
-    <y-m>-0.97</y-m>
-    <z-m>0.515</z-m>
-    <roll-deg>25</roll-deg>
+    <y-m>-0.94</y-m>
+    <z-m>0.55</z-m>
+    <pitch-deg>40</pitch-deg>
+    <heading-deg>-90</heading-deg>
   </offsets>
  </model>
 

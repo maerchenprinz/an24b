@@ -14,7 +14,7 @@ var enableOSD = func {
     right.add("an24/Electrics/CONN_RK_Akku-AZSemerg");
     right.add("an24/Electrics/CONN_AZSmain-AZSemerg");
 }
-enableOSD();
+# enableOSD();
 
 
 var random_voltage = func {
@@ -23,7 +23,6 @@ var random_voltage = func {
 	setprop("an24/Electrics/random_gs24", rand() * 4 + 26.5 );
 	setprop("an24/Electrics/random_go16l", rand() * 10 + 110 );
 	setprop("an24/Electrics/random_go16r", rand() * 10 + 110 );
-#	setprop("an24/Electrics/random_go16l", rand() * 0.1 + 0.95 );
 }
  setlistener("sim/signals/fdm-initialized", random_voltage);
 

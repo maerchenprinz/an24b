@@ -1,7 +1,6 @@
 <?xml version="1.0"?>
 
 <!-- Levers to switch from normal to emergency or reserve pitots/static ports -->
-
 <PropertyList>
 
 <model>
@@ -9,7 +8,7 @@
   <offsets>
     <x-m>2.6</x-m>
     <y-m>-0.975</y-m>
-    <z-m>0.5</z-m>
+    <z-m>0.215</z-m>
   </offsets>
 </model>
 
@@ -19,7 +18,7 @@
     <pitch-deg>-47.5</pitch-deg>
     <x-m>2.68</x-m>
     <y-m>-0.975</y-m>
-    <z-m>0.52</z-m>
+    <z-m>0.235</z-m>
   </offsets>
 </model>
 
@@ -31,7 +30,7 @@
     <!--pitch-deg>10.5</pitch-deg-->
     <x-m>2.58</x-m>
     <y-m>1.0</y-m>
-    <z-m>0.62</z-m>
+    <z-m>0.335</z-m>
   </offsets>
 </model>
 

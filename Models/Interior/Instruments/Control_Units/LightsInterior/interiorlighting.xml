@@ -9,7 +9,7 @@
     <pitch-deg>-25</pitch-deg>
     <x-m>2.125</x-m>
     <y-m>-0.6397</y-m>
-    <z-m>0.638</z-m>
+    <z-m>0.353</z-m>
   </offsets>
 </model>
 
@@ -20,7 +20,7 @@
   <heading-deg>82</heading-deg>
     <x-m>2.37</x-m>
     <y-m>-0.956</y-m>
-    <z-m>0.753</z-m>
+    <z-m>0.468</z-m>
   </offsets>
 </model>
 
@@ -30,7 +30,7 @@
   <heading-deg>82</heading-deg>
     <x-m>2.32</x-m>
     <y-m>-0.949</y-m>
-    <z-m>0.753</z-m>
+    <z-m>0.468</z-m>
   </offsets>
 </model>
 
@@ -40,7 +40,7 @@
   <heading-deg>82</heading-deg>
     <x-m>2.27</x-m>
     <y-m>-0.941</y-m>
-    <z-m>0.753</z-m>
+    <z-m>0.468</z-m>
   </offsets>
 </model>
 
@@ -51,7 +51,7 @@
     <pitch-deg>-90</pitch-deg>
     <x-m>2.43</x-m>
     <y-m>0.9</y-m>
-    <z-m>0.486</z-m>
+    <z-m>0.201</z-m>
   </offsets>
 </model>
 
@@ -61,7 +61,7 @@
     <pitch-deg>-90</pitch-deg>
     <x-m>2.42</x-m>
     <y-m>0.95</y-m>
-    <z-m>0.486</z-m>
+    <z-m>0.201</z-m>
   </offsets>
 </model>
 
@@ -72,7 +72,7 @@
     <pitch-deg>79.5</pitch-deg>
     <x-m>2.62</x-m>
     <y-m>-0.06</y-m>
-    <z-m>1.376</z-m>
+    <z-m>1.091</z-m>
   </offsets>
 </model>
 
@@ -82,7 +82,7 @@
     <pitch-deg>79.5</pitch-deg>
     <x-m>2.7</x-m>
     <y-m>-0.06</y-m>
-    <z-m>1.391</z-m>
+    <z-m>1.106</z-m>
   </offsets>
 </model>
 
@@ -93,7 +93,7 @@
     <pitch-deg>180</pitch-deg>
     <x-m>3.997</x-m>
     <y-m>0.83</y-m>
-    <z-m>0.76</z-m>
+    <z-m>0.415</z-m>
   </offsets>
 </model>
 
@@ -103,7 +103,7 @@
     <pitch-deg>180</pitch-deg>
     <x-m>3.997</x-m>
     <y-m>0.90</y-m>
-    <z-m>0.76</z-m>
+    <z-m>0.415</z-m>
   </offsets>
 </model>
 
@@ -114,7 +114,7 @@
     <heading-deg>90</heading-deg>
     <x-m>3.75</x-m>
     <y-m>-0.918</y-m>
-    <z-m>0.736</z-m>
+    <z-m>0.451</z-m>
   </offsets>
 </model>
 
@@ -124,7 +124,7 @@
     <heading-deg>90</heading-deg>
     <x-m>3.985</x-m>
     <y-m>-0.918</y-m>
-    <z-m>0.736</z-m>
+    <z-m>0.451</z-m>
   </offsets>
 </model>
 

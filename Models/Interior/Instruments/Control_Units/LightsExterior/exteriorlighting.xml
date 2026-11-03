@@ -1,7 +1,6 @@
 <?xml version="1.0"?>
 
 <!-- Switches below middle panel -->
-
 <PropertyList>
 
 <model>
@@ -10,7 +9,7 @@
    <pitch-deg>-25</pitch-deg>
    <x-m>2.115</x-m>
    <y-m>-0.1956</y-m>
-   <z-m>0.653</z-m>
+   <z-m>0.368</z-m>
   </offsets>
 </model>
 
@@ -20,7 +19,7 @@
    <pitch-deg>-25</pitch-deg>
    <x-m>2.114</x-m>
    <y-m>-0.1677</y-m>
-   <z-m>0.653</z-m>
+   <z-m>0.368</z-m>
   </offsets>
 </model>
 
@@ -30,7 +29,7 @@
    <pitch-deg>-25</pitch-deg>
    <x-m>2.114</x-m>
    <y-m>-0.1216</y-m>
-   <z-m>0.653</z-m>
+   <z-m>0.368</z-m>
   </offsets>
 </model>
 
@@ -40,7 +39,7 @@
    <pitch-deg>-25</pitch-deg>
    <x-m>2.114</x-m>
    <y-m>-0.0789</y-m>
-   <z-m>0.653</z-m>
+   <z-m>0.368</z-m>
   </offsets>
 </model>
 

@@ -9,7 +9,7 @@
    <offsets>
      <x-m>2.36</x-m>
      <y-m>-0.96</y-m>
-     <z-m>0.691</z-m>
+     <z-m>0.406</z-m>
      <heading-deg>82</heading-deg>
    </offsets>
  </model>
@@ -20,7 +20,7 @@
    <offsets>
     <x-m>2.091</x-m>
     <y-m>-0.3454</y-m>
-    <z-m>0.73</z-m>
+    <z-m>0.445</z-m>
    </offsets>
  </model>
 
@@ -29,7 +29,7 @@
    <offsets>
     <x-m>2.091</x-m>
     <y-m>-0.3196</y-m>
-    <z-m>0.73</z-m>
+    <z-m>0.445</z-m>
    </offsets>
  </model>
 
@@ -39,7 +39,7 @@
    <offsets>
     <x-m>2.0905</x-m>
     <y-m>-0.3474</y-m>
-    <z-m>0.772</z-m>
+    <z-m>0.487</z-m>
    </offsets>
  </model>
 
@@ -48,7 +48,7 @@
    <offsets>
     <x-m>2.0905</x-m>
     <y-m>-0.3176</y-m>
-    <z-m>0.772</z-m>
+    <z-m>0.487</z-m>
    </offsets>
  </model>
 

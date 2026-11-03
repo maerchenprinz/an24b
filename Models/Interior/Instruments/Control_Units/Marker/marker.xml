@@ -1,7 +1,6 @@
 <?xml version="1.0"?>
 
 <!-- Marker, left panel -->
-
 <PropertyList>
 
 <model>
@@ -9,7 +8,7 @@
   <offsets>
     <x-m>2.09232</x-m>
     <y-m>-0.36</y-m>
-    <z-m>1.06</z-m>
+    <z-m>0.775</z-m>
   </offsets>
 </model>
 
@@ -18,7 +17,7 @@
   <offsets>
     <x-m>2.09232</x-m>
     <y-m>-0.334</y-m>
-    <z-m>1.06</z-m>
+    <z-m>0.775</z-m>
   </offsets>
 </model>
 
@@ -27,7 +26,7 @@
   <offsets>
     <x-m>2.09232</x-m>
     <y-m>-0.308</y-m>
-    <z-m>1.05</z-m>
+    <z-m>0.765</z-m>
   </offsets>
 </model>
 

@@ -34,7 +34,7 @@
 
  <channel name="Fluid Levels" execrate="20">
 
- <fcs_function name="/an24/Hydraulics/Tank_l">
+ <fcs_function name="/an24/Hydraulics/Reservoir_l">
   <function>
 
  <difference>
@@ -51,26 +51,29 @@
 
  </channel>
 
-<!-- MAX PRESSURE FROM DEVICES -->
+<!-- PRESSURE/FLOW RATE FROM DEVICES -->
  <channel name="Pumps 623AN" execrate="8">
 
- <!--fcs_function name="/an24/Hydraulics/Pump623L_kgcm2">
+ <fcs_function name="/an24/Hydraulics/Pump623L_kgcm2">
   <function>
 
    <table>
+    <independentVar lookup="row">/an24/Hydraulics/Pump623L_operating</independentVar>
+    <independentVar lookup="column">propulsion/engine[0]/engine-rpm-percent</independentVar>
     <independentVar>propulsion/engine[0]/engine-rpm-percent</independentVar>
      <tableData>
-	  0.0   0.0
-	 90.0  15.0
-	100.0 155.0
-	130.0 170.0
+		0	1
+	0.0	0.0	0.0
+	90.0	15.0	5.0
+	100.0	155.0	10.0
+	130.0	170.0	15.0
      </tableData>
    </table>
 
   </function>
- </fcs_function-->
+ </fcs_function>
 
- <!--fcs_function name="/an24/Hydraulics/Pump623R_kgcm2">
+ <fcs_function name="/an24/Hydraulics/Pump623R_kgcm2">
   <function>
 
    <table>
@@ -84,15 +87,16 @@
    </table>
 
   </function>
- </fcs_function-->
+ </fcs_function>
 
 
- <!--fcs_function name="/an24/Hydraulics/Pump623L_lpermin">
+ <fcs_function name="/an24/Hydraulics/Pump623L_lpermin">
   <function>
 
    <table>
     <independentVar>/an24/Hydraulics/Pump623L_kgcm2</independentVar>
      <tableData>
+
 	  0.0  0.0
 	  2.5  8.0
 	  5.0 22.0
@@ -123,7 +127,42 @@
    </table>
 
   </function>
- </fcs_function-->
+ </fcs_function>
+
+ <fcs_function name="/an24/Hydraulics/AccuTank1_l">
+  <function>
+
+  <sum>
+   <property>/an24/Hydraulics/AccuTank1_l</property>
+
+   <product>
+    <difference>
+     <property>/an24/Hydraulics/Pump623_lpermin</property>
+     <property>/an24/Hydraulics/ConsumerSum</property>
+    </difference>
+
+    <property>simulation/channel-dt</property>
+   </product>
+  </sum>
+
+  </function>
+  <clipto>
+   <min>0.0</min>
+   <max>4.0</max>
+  </clipto>
+ </fcs_function>
+
+ <!--actuator name="/an24/Hydraulics/AccuTank1_l">
+  <input>/an24/Hydraulics/AccuTank1_l</input>
+  <lag>0</lag>
+  <rate_limit sense="incr">/an24/Hydraulics/Pump623_lpermin</rate_limit>
+  <rate_limit sense="decr">/an24/Hydraulics/ConsumerSum</rate_limit>
+  <clipto>
+    <min>0.0</min>
+    <max>4.0</max>
+   </clipto>
+ </actuator-->
+
 
  </channel>
 
@@ -141,7 +180,7 @@
  </channel>
 
 <!-- PRESSURES in SYSTEMS -->
- <!--channel name="Pressure" execrate="8">
+ <channel name="Pressure/Flow" execrate="8">
 
  <switch name="/an24/Hydraulics/Pump623_kgcm2">
   <default value="/an24/Hydraulics/Pump623L_kgcm2"/>
@@ -150,22 +189,29 @@
    </test>
  </switch>
 
-  <switch name="/an24/Hydraulics/UI2-240main">
+ <switch name="/an24/Hydraulics/Pump623_lpermin">
+  <default value="/an24/Hydraulics/Pump623L_lpermin"/>
+   <test value="/an24/Hydraulics/Pump623R_lpermin">
+	/an24/Hydraulics/Pump623R_kgcm2 GT /an24/Hydraulics/Pump623L_kgcm2
+   </test>
+ </switch>
+
+  <!--switch name="/an24/Hydraulics/UI2-240main">
    <default value="/an24/Hydraulics/Pump623_kgcm2"/>
    <test logic="AND" value="/an24/Hydraulics/Pump465_kgcm2">
 	/an24/Hydraulics/ConnectValve EQ 1.0
 	/an24/Hydraulics/Pump623_kgcm2 GE /an24/Hydraulics/Pump465_kgcm2
    </test>
-  </switch>
+  </switch-->
 
-  <switch name="/an24/Hydraulics/UI1-240accu">
+  <!--switch name="/an24/Hydraulics/UI1-240accu">
    <default value="0"/>
     <test value="1">
 	/an24/Hydraulics/ConnectValve EQ 1.0
     </test>
-  </switch>
+  </switch-->
 
- </channel-->
+ </channel>
 
  <channel name="Entbremsautomat" execrate="8">
 

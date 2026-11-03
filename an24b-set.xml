@@ -1918,11 +1918,16 @@ Vref for less than 19 t: 200 km/h (flaps 38)
   </GPK-52>
 
   <Hydraulics>
-   <ConnectValve type="double">0.0</ConnectValve>
-   <Overall_l type="double">60.0</Overall_l>
-   <AccuTank1_l type="double">0.0</AccuTank1_l>
-   <AccuTank2_l type="double">0.0</AccuTank2_l>
-   <sw_emergpump type="double">0.0</sw_emergpump>
+   <ConnectValve type="float">0.0</ConnectValve>
+   <ConnectValve_652600 type="float">0.0</ConnectValve_652600>
+   <ConsumerSum type="float">0.0</ConsumerSum>
+   <Overall_l type="float">60.0</Overall_l>
+   <Pump465_operating type="int">0</Pump465_operating>
+   <Pump623L_operating type="int">0</Pump623L_operating>
+   <Pump623R_operating type="int">0</Pump623R_operating>
+   <AccuTank1_l type="float">0.0</AccuTank1_l>
+   <AccuTank2_l type="float">0.0</AccuTank2_l>
+   <sw_emergpump type="float">0.0</sw_emergpump>
   </Hydraulics>
 
   <Kurs-MP>

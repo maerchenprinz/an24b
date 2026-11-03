@@ -1,7 +1,6 @@
 <?xml version="1.0"?>
 
 <!-- Lamp row at bottom of middle panel, numbered left to right -->
-
 <PropertyList>
 
  <model>
@@ -9,7 +8,7 @@
    <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.125</y-m>
-    <z-m>0.707</z-m>
+    <z-m>0.422</z-m>
    </offsets>
  </model>
 
@@ -18,7 +17,7 @@
    <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.086</y-m>
-    <z-m>0.707</z-m>
+    <z-m>0.422</z-m>
    </offsets>
  </model>
 
@@ -27,7 +26,7 @@
    <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.0607</y-m>
-    <z-m>0.707</z-m>
+    <z-m>0.422</z-m>
    </offsets>
  </model>
 
@@ -36,7 +35,7 @@
    <offsets>
     <x-m>2.096</x-m>
     <y-m>-0.019</y-m>
-    <z-m>0.707</z-m>
+    <z-m>0.422</z-m>
    </offsets>
  </model>
 
@@ -45,7 +44,7 @@
    <offsets>
     <x-m>2.096</x-m>
     <y-m>0.003</y-m>
-    <z-m>0.707</z-m>
+    <z-m>0.422</z-m>
    </offsets>
  </model>
 
@@ -54,7 +53,7 @@
    <offsets>
     <x-m>2.096</x-m>
     <y-m>0.031</y-m>
-    <z-m>0.707</z-m>
+    <z-m>0.422</z-m>
    </offsets>
  </model>
 
@@ -63,7 +62,7 @@
    <offsets>
     <x-m>2.096</x-m>
     <y-m>0.0708</y-m>
-    <z-m>0.707</z-m>
+    <z-m>0.422</z-m>
    </offsets>
  </model>
 
@@ -72,7 +71,7 @@
    <offsets>
     <x-m>2.096</x-m>
     <y-m>0.093</y-m>
-    <z-m>0.707</z-m>
+    <z-m>0.422</z-m>
    </offsets>
  </model>
 
