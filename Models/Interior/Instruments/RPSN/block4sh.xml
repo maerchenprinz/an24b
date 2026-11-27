@@ -1,11 +1,10 @@
 <?xml version="1.0"?>
 
 <!-- Block 4sh of RPSN radar -->
-
 <PropertyList>
  <path>block4sh.ac</path>
 
- <animation>
+ <!--animation>
    <type>material</type>
    <object-name>screen</object-name>
    <emission>
@@ -14,11 +13,10 @@
      <blue>1.0</blue>
      <factor-prop>an24/RPSN/isterrain</factor-prop>
    </emission>
- </animation>
+ </animation-->
 
 <!-- RPSN bearing -->
-
- <animation>
+ <!--animation>
    <type>knob</type>
    <object-name>bearing</object-name>
    <property>an24/RPSN/bearing</property>
@@ -53,11 +51,10 @@
          <property>an24/RPSN/bearing</property>
        </binding>
      </hovered>
- </animation>
+ </animation-->
 
 <!-- RPSN azimut -->
-
- <animation>
+ <!--animation>
    <type>knob</type>
    <object-name>azimut</object-name>
    <property>an24/RPSN/azimut</property>
@@ -88,12 +85,10 @@
          <label>Azimut: %3d</label>
          <measure-text>Azimut: 123</measure-text>
          <tooltip-id>rpsn-azim</tooltip-id>
-         <!--mapping>heading</mapping-->
+         <mapping>heading</mapping>
          <property>an24/RPSN/azimut</property>
        </binding>
      </hovered>
- </animation>
-
-
+ </animation-->
 
 </PropertyList>

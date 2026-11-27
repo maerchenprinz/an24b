@@ -302,12 +302,12 @@ kppm_init(1);
 
 #########################################
 ## PPS-2MKV (or VMK or MVK)
-## 1.9A max (lamp test)
 #########################################
-# Warnings (not triggered when flying with one engine):
-# 3.	Gear down!: All gears up + Throttle below 25deg + Flaps 13-17deg = Siren + warning light (can't be deactivated)
-# 2.	Gear and Flaps down!:	All gears up + Throttle below 25deg + Flaps not 13-17deg = Siren + warning light (can be deactivated)
-# 1.	Flaps down!:	Front gear down + Throttle above 76deg + Flaps not 13-17deg = Siren + warning light (can be deactivated)
+# ТЕХНИЧЕСКОЕ ОПИСАНИЕ, КНИГА 4, p.48
+# Warnings:
+# 3.	Gear down!: All gears up + UPRT below 25deg + Flaps 13-17deg = Siren + warning light (can't be deactivated)
+# 2.	Gear and Flaps down!:	All gears up + UPRT below 25deg + Flaps not 13-17deg = Siren + warning light (can be deactivated)
+# 1.	Flaps down!:	Front gear down + UPRT above 76deg + Flaps not 13-17deg = Siren + warning light (can be deactivated)
 var pps_warning = func {
 	var uprtl_deg = getprop("/controls/engines/engine[0]/throttle-uprt-lever-angle");
 	var uprtr_deg = getprop("/controls/engines/engine[1]/throttle-uprt-lever-angle");
@@ -316,8 +316,8 @@ var pps_warning = func {
 	var gear_posR = getprop("gear/gear[2]/position-norm");
 	var flap_pos = getprop("surface-positions/flap-pos-norm");
 	
-	if ( getprop("an24/PPS/warning-power") == 1 and getprop("engines/engine[0]/running") == 1 and getprop("engines/engine[1]/running") == 1 ) {
-		if ( (gear_posF + gear_posL + gear_posR == 0.0 ) and (uprtl_deg < 24 or uprtr_deg < 24) ) {
+	if ( getprop("an24/PPS/warning-power") == 1) {
+		if ( (gear_posF + gear_posL + gear_posR == 0.0 ) and (uprtl_deg < 24 and uprtr_deg < 24) ) {
 			if ( flap_pos > 0.342 and flap_pos < 0.447 ) {
 			setprop("an24/PPS/warning", 3 );
 			setprop("an24/Siren/constant", 3 );
@@ -327,7 +327,7 @@ var pps_warning = func {
 			setprop("an24/Siren/constant", 2 );
 			}
 		}
-		else if ( gear_posF == 1.0 and (uprtl_deg > 76 or uprtr_deg > 76) and (flap_pos < 0.342 or flap_pos > 0.447 ) ) {
+		else if ( gear_posF == 1.0 and (uprtl_deg > 76 and uprtr_deg > 76) and (flap_pos < 0.342 or flap_pos > 0.447 ) ) {
 		setprop("an24/PPS/warning", 1 );
 		setprop("an24/Siren/constant", 1 );
 		}
@@ -342,8 +342,6 @@ var pps_warning = func {
 	}	
 }
  setlistener("an24/PPS/warning-power", pps_warning, 0, 0 );
- setlistener("engines/engine[0]/running", pps_warning, 0, 0 );
- setlistener("engines/engine[1]/running", pps_warning, 0, 0 );
  setlistener("/controls/engines/engine[0]/throttle-uprt-lever-angle", pps_warning, 0, 0 );
  setlistener("/controls/engines/engine[1]/throttle-uprt-lever-angle", pps_warning, 0, 0 );
  setlistener("gear/gear[0]/position-norm", pps_warning, 0, 0 );

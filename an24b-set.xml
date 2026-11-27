@@ -427,14 +427,14 @@ Vref for less than 19 t: 200 km/h (flaps 38)
   </aircraft-data>
 
   <flaps>
-	  <setting>0.0</setting>
-	  <setting>0.1316</setting>
-	  <setting>0.2632</setting>
-	  <setting>0.3947</setting>
-	  <setting>0.5263</setting>
-	  <setting>0.6579</setting>
-	  <setting>0.7895</setting>
-	  <setting>1.0</setting>
+   <setting>0.0</setting>
+   <setting>0.1316</setting>
+   <setting>0.2632</setting>
+   <setting>0.3947</setting>
+   <setting>0.5263</setting>
+   <setting>0.6579</setting>
+   <setting>0.7895</setting>
+   <setting>1.0</setting>
   </flaps>
 
  <gui>
@@ -2215,6 +2215,9 @@ Vref for less than 19 t: 200 km/h (flaps 38)
  </an24>
 
  <nasal>
+  <an24b>
+    <file>Nasal/an24b-limits.nas</file>
+  </an24b>
   <autostart>
     <file>Nasal/autostart.nas</file>
   </autostart>
@@ -2260,8 +2263,27 @@ Vref for less than 19 t: 200 km/h (flaps 38)
  </nasal>
 
  <limits>
+  <max-flap-extension-speed>
+   <flaps>0.001</flaps><!--below 15deg-->
+   <speed>162</speed>
+  </max-flap-extension-speed>
+  <max-flap-extension-speed>
+   <flaps>0.4</flaps><!--above 15deg-->
+   <speed>135</speed>
+  </max-flap-extension-speed>
+  
+  <vne>291</vne>
+  
+  <max-gear-extension-speed>168</max-gear-extension-speed>
+  
+  <!--max-positive-g>4.4</max-positive-g-->
+  <!--max-negative-g>-1.76</max-negative-g-->
+
   <mass-and-balance>
-    <maximum-takeoff-mass-lbs type="double">46297</maximum-takeoff-mass-lbs> <!-- 21 t -->
+    <maximum-ramp-mass-lbs>47399</maximum-ramp-mass-lbs><!--21.5t-->
+    <maximum-takeoff-mass-lbs>46297</maximum-takeoff-mass-lbs><!--21t-->
+    <maximum-landing-mass-lbs>46297</maximum-landing-mass-lbs><!--21t-->
+    <maximum-zero-fuel-mass-lbs>29542</maximum-zero-fuel-mass-lbs><!--13.4t-->
   </mass-and-balance>
  </limits>
 

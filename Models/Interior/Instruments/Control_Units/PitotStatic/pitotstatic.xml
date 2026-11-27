@@ -7,7 +7,7 @@
  <path>lc_pitot_valve.xml</path>
   <offsets>
     <x-m>2.6</x-m>
-    <y-m>-0.975</y-m>
+    <y-m>-0.965</y-m>
     <z-m>0.215</z-m>
   </offsets>
 </model>
@@ -17,7 +17,7 @@
   <offsets>
     <pitch-deg>-47.5</pitch-deg>
     <x-m>2.68</x-m>
-    <y-m>-0.975</y-m>
+    <y-m>-0.96</y-m>
     <z-m>0.235</z-m>
   </offsets>
 </model>

@@ -12,6 +12,28 @@
    <path>Aircraft/Generic/marker.xml</path>
   </model>
 
+<!--Furnishings-->
+ <model>
+  <name>Furnishings</name>
+  <path>Models/Interior/cockpitfurnishings16.ac</path>
+  <offsets>
+    <x-m>0.0</x-m>
+    <y-m>0.0</y-m>
+    <z-m>0.0</z-m>
+  </offsets>
+ </model>
+
+<!--Windows-->
+ <!--model>
+  <name>Windows</name>
+  <path>Models/Interior/windows.xml</path>
+  <offsets>
+    <x-m>0.0</x-m>
+    <y-m>0.0</y-m>
+    <z-m>0.0</z-m>
+  </offsets>
+ </model-->
+
 <!--Cockpit animations-->
  <effect>
   <inherits-from>Aircraft/an24b/Models/Effects/alu</inherits-from>
@@ -743,17 +765,6 @@
    <y-factor>0.0</y-factor>
    <z-factor>0.04</z-factor>
  </animation>
-
-<!--Windows-->
- <model>
-  <name>Windows</name>
-  <path>Models/Interior/windows.xml</path>
-  <offsets>
-    <x-m>0.0</x-m>
-    <y-m>0.0</y-m>
-    <z-m>0.0</z-m>
-  </offsets>
- </model>
 
 <!--Trimwheel-->
  <animation>

@@ -66,8 +66,8 @@
 <model>
  <path>steering-wheel.xml</path>
   <offsets>
-    <x-m>2.6</x-m>
-    <y-m>-0.87</y-m>
+    <x-m>2.61</x-m>
+    <y-m>-0.85</y-m>
     <z-m>0.233</z-m>
   </offsets>
 </model>
