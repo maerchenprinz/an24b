@@ -1883,7 +1883,6 @@ Vref for less than 19 t: 200 km/h (flaps 38)
 
   <FuelControl>
    <TG-16_cutoff type="double">1.0</TG-16_cutoff>
-   <auto-fuel-dosing type="double">0.0</auto-fuel-dosing>
    <crossfeed type="int">0</crossfeed>
    <cutoff-l-by-sw type="int">1</cutoff-l-by-sw>
    <cutoff-l-by-fs type="int">0</cutoff-l-by-fs>
