@@ -66,7 +66,7 @@ var RollControl = func(rollstep) {
 	setprop("an24/ZK-2/mp_heading-bug", math.periodic(0, 360, getprop("an24/ZK-2/mp_heading-bug") + rollstep) );
 	}
 	else {
-	setprop("an24/AP-28l1/knob_roll-control", math.clamp( (getprop("an24/AP-28l1/knob_roll-control") + (rollstep*2.5) ), -30, 30 ) );
+	setprop("an24/AP-28l1/knob_roll-control", math.clamp( (getprop("an24/AP-28l1/knob_roll-control") + (rollstep*5) ), -30, 30 ) );
 	}
 }
 

@@ -417,7 +417,7 @@
 
  </channel>
 
- <channel name="PRT-24 EGT limiter by OAT and pressure left">
+ <channel name="PRT-24 EGT limiter by OAT and pressure">
 
  <fcs_function name="/an24/FuelControl/ADT_tC_sector_left">
   <function>

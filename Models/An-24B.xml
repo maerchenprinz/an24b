@@ -211,27 +211,87 @@
  <animation>
   <type>select</type>
   <object-name>PRF-4left_comp</object-name>
-  <object-name>PRF-4right_comp</object-name>
   <condition>
-   <less-than>
-    <property>position/altitude-agl-ft</property>
-    <value>1500</value>
-   </less-than>
+   <and>
+    <less-than>
+     <property>position/altitude-agl-ft</property>
+     <value>1500</value>
+    </less-than>
+    <greater-than>
+     <property>an24/lights/PRF-4L_lamp</property>
+     <value>0.0</value>
+    </greater-than>
+   </and>
   </condition>
  </animation>
- 
+
  <animation>
   <type>select</type>
-  <object-name>OSS-61red_comp</object-name>
-  <object-name>OSS-61white_comp</object-name>
+  <object-name>PRF-4right_comp</object-name>
+  <condition>
+   <and>
+    <less-than>
+     <property>position/altitude-agl-ft</property>
+     <value>1500</value>
+    </less-than>
+    <greater-than>
+     <property>an24/lights/PRF-4R_lamp</property>
+     <value>0.0</value>
+    </greater-than>
+   </and>
+  </condition>
+ </animation>
+
+ <animation>
+  <type>select</type>
   <object-name>BANO-57white_comp</object-name>
   <object-name>BANO-57red_comp</object-name>
   <object-name>BANO-57green_comp</object-name>
   <condition>
-   <less-than>
-    <property>position/altitude-agl-ft</property>
-    <value>300</value>
-   </less-than>
+   <and>
+    <less-than>
+     <property>position/altitude-agl-ft</property>
+     <value>300</value>
+    </less-than>
+    <equals>
+     <property>an24/lights/BANO-57</property>
+     <value>1</value>
+    </equals>
+   </and>
+  </condition>
+ </animation>
+
+ <animation>
+  <type>select</type>
+  <object-name>OSS-61red_comp</object-name>
+  <condition>
+   <and>
+    <less-than>
+     <property>position/altitude-agl-ft</property>
+     <value>300</value>
+    </less-than>
+    <equals>
+     <property>an24/lights/OSS-61red_visible</property>
+     <value>1</value>
+    </equals>
+   </and>
+  </condition>
+ </animation>
+
+ <animation>
+  <type>select</type>
+  <object-name>OSS-61white_comp</object-name>
+  <condition>
+   <and>
+    <less-than>
+     <property>position/altitude-agl-ft</property>
+     <value>300</value>
+    </less-than>
+    <equals>
+     <property>an24/lights/OSS-61white_visible</property>
+     <value>1</value>
+    </equals>
+   </and>
   </condition>
  </animation>
  

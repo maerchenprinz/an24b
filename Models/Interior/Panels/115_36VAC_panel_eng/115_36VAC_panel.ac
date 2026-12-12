@@ -1700,7 +1700,7 @@ refs 4
 188 0.736479 0.327532
 kids 0
 OBJECT poly
-name "object"
+name "fuse_panel"
 loc -0.00562951 -0.00749999 -1.49012e-08
 texture "115_36VAC_panel.png"
 crease 45.000000

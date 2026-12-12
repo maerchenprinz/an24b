@@ -20,8 +20,8 @@
      </condition>
       <command>nasal</command>
       <script>
-	interpolate("fdm/jsbsim/fcs/prop-governor[0]/min-blade-angle", 19.0, 1.0 );
-	interpolate("fdm/jsbsim/fcs/prop-governor[1]/min-blade-angle", 19.0, 1.0 );
+	setprop("fdm/jsbsim/fcs/prop-governor[0]/min-blade-angle", 19.0, 1.0 );
+	setprop("fdm/jsbsim/fcs/prop-governor[1]/min-blade-angle", 19.0, 1.0 );
       </script>
     </binding>
 
@@ -63,8 +63,8 @@
      </condition>
       <command>nasal</command>
       <script>
-	interpolate("fdm/jsbsim/fcs/prop-governor[0]/min-blade-angle", 8.0, 1.0 );
-	interpolate("fdm/jsbsim/fcs/prop-governor[1]/min-blade-angle", 8.0, 1.0 );
+	setprop("fdm/jsbsim/fcs/prop-governor[0]/min-blade-angle", 8.0, 1.0 );
+	setprop("fdm/jsbsim/fcs/prop-governor[1]/min-blade-angle", 8.0, 1.0 );
       </script>
     </binding>
 

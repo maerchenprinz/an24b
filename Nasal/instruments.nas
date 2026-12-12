@@ -204,12 +204,13 @@ var fixbuttons1 = func (buttonnav) {
 	interpolate("an24/ARK-11/mem1/animfix" ~ buttonnav ~ "", 1.0, 0.1 );
 	var pressed1 = getprop("an24/ARK-11/mem1/fixpressed");
 	setprop("an24/ARK-11/mem1/animfix" ~ pressed1 ~ "", 0.0 );
-	setprop("an24/ARK-11/mem1/fixpressed", buttonnav );
 	if ( getprop("an24/ARK-11/mem1/fixp") == 1.0 or getprop("an24/ARK-11/panel_nav_oh") == 1 or getprop("an24/ARK-11/panelpowernav_27V") == 0) {
 	settimer(func {interpolate("an24/ARK-11/mem1/animfix" ~ buttonnav ~ "", 0.0, 0.1 );},0.1);
 	}
 
 	if ( getprop("an24/ARK-11/panelpowernav_27V") == 1 and getprop("an24/ARK-11/panel_nav_oh") == 0.0 ) {
+		settimer(func {interpolate("an24/ARK-11/mem1/animfix" ~ pressed1 ~ "", 0.0, 0.1 );},0.1);
+		setprop("an24/ARK-11/mem1/fixpressed", buttonnav );
 		if ( getprop("an24/ARK-11/mem1/fixp") == 1.0 ) {
 		setprop("an24/ARK-11/mem1/fix" ~ buttonnav ~ "sb", getprop("an24/ARK-11/sub-band-khz-1") );
 		setprop("an24/ARK-11/mem1/fix" ~ buttonnav ~ "ff", getprop("an24/ARK-11/fine-khz-1") );
@@ -225,19 +226,20 @@ var fixbuttons2 = func (button2) {
 	interpolate("an24/ARK-11/mem2/animfix" ~ button2 ~ "", 1.0, 0.1 );
 	var pressed2 = getprop("an24/ARK-11/mem2/fixpressed");
 	setprop("an24/ARK-11/mem2/animfix" ~ pressed2 ~ "", 0.0 );
-	setprop("an24/ARK-11/mem2/fixpressed", button2 );
 	if ( getprop("an24/ARK-11/mem2/fixp") == 1.0 or getprop("an24/ARK-11/panelpower2_27V") == 0) {
 	settimer(func {interpolate("an24/ARK-11/mem2/animfix" ~ button2 ~ "", 0.0, 0.1 );},0.1);
 	}
 
 	if ( getprop("an24/ARK-11/panelpower2_27V") == 1 ) {
+		settimer(func {interpolate("an24/ARK-11/mem2/animfix" ~ pressed2 ~ "", 0.0, 0.1 );},0.1);
+		setprop("an24/ARK-11/mem2/fixpressed", button2 );
 		if ( getprop("an24/ARK-11/mem2/fixp") == 1.0 ) {
 		setprop("an24/ARK-11/mem2/fix" ~ button2 ~ "sb", getprop("an24/ARK-11/sub-band-khz-2") );
 		setprop("an24/ARK-11/mem2/fix" ~ button2 ~ "ff", getprop("an24/ARK-11/fine-khz-2") );
 		}
 		else {
-		interpolate("an24/ARK-11/sub-band-khz-2", getprop("an24/ARK-11/mem2/fix" ~ button2 ~ "sb"), 2.0 );
-		interpolate("an24/ARK-11/fine-khz-2", getprop("an24/ARK-11/mem2/fix" ~ button2 ~ "ff"), 2.4 );
+		interpolate("an24/ARK-11/sub-band-khz-2", getprop("an24/ARK-11/mem1/fix" ~ button2 ~ "sb"), 2.0 );
+		interpolate("an24/ARK-11/fine-khz-2", getprop("an24/ARK-11/mem1/fix" ~ button2 ~ "ff"), 2.4 );
 		}
 	}
 }
@@ -246,14 +248,21 @@ var fixbuttonsoh = func (buttonoh) {
 	interpolate("an24/ARK-11/mem1/animfixoh" ~ buttonoh ~ "", 1.0, 0.1 );
 	var pressedoh = getprop("an24/ARK-11/mem1/fixohpressed");
 	setprop("an24/ARK-11/mem1/animfixoh" ~ pressedoh ~ "", 0.0 );
-	setprop("an24/ARK-11/mem1/fixohpressed", buttonoh );
 	if ( getprop("an24/ARK-11/mem1/fixp") == 1.0 or getprop("an24/ARK-11/panel_nav_oh") == 0 or getprop("an24/ARK-11/panelpoweroh_27V") == 0) {
 	settimer(func {interpolate("an24/ARK-11/mem1/animfixoh" ~ buttonoh ~ "", 0.0, 0.1 );},0.1);
 	}
 
-	else {
-	interpolate("an24/ARK-11/sub-band-khz-1", getprop("an24/ARK-11/mem1/fix" ~ buttonoh ~ "sb"), 2.0 );
-	interpolate("an24/ARK-11/fine-khz-1", getprop("an24/ARK-11/mem1/fix" ~ buttonoh ~ "ff"), 2.4 );
+	if ( getprop("an24/ARK-11/panelpowernav_27V") == 1 and getprop("an24/ARK-11/panel_nav_oh") == 0 ) {
+		settimer(func {interpolate("an24/ARK-11/mem1/animfix" ~ pressedoh ~ "", 0.0, 0.1 );},0.1);
+		setprop("an24/ARK-11/mem1/fixohpressed", buttonoh );
+		if ( getprop("an24/ARK-11/mem1/fixp") == 1.0 ) {
+		setprop("an24/ARK-11/mem1/fix" ~ buttonoh ~ "sb", getprop("an24/ARK-11/sub-band-khz-1") );
+		setprop("an24/ARK-11/mem1/fix" ~ buttonoh ~ "ff", getprop("an24/ARK-11/fine-khz-1") );
+		}
+		else {
+		interpolate("an24/ARK-11/sub-band-khz-1", getprop("an24/ARK-11/mem1/fix" ~ buttonoh ~ "sb"), 2.0 );
+		interpolate("an24/ARK-11/fine-khz-1", getprop("an24/ARK-11/mem1/fix" ~ buttonoh ~ "ff"), 2.4 );
+		}
 	}
 }
 
@@ -377,7 +386,6 @@ var r802_1_txrx = func {
  setlistener("an24/AC_Panel/fuse0102", r802_1_txrx, 0, 0 );
  setlistener("an24/AC_Panel/fuse0103", r802_1_txrx, 0, 0 );
  setlistener("an24/R-802/kn_volume-1", r802_1_txrx, 0, 0 );
-
 
 # Transfer freqs from memory to dial
 var r802_1_freqremem = func {

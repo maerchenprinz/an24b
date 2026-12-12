@@ -116,15 +116,15 @@ Specific for AN-24B
     <number>0</number>
   </dme>
 
-  <marker-beacon>
-    <name>marker-beacon</name>
-    <number>0</number>
-  </marker-beacon>
-  
   <magnetic-compass>
     <name>magnetic-compass</name>
     <number>0</number>
   </magnetic-compass>
+
+  <marker-beacon>
+    <name>marker-beacon</name>
+    <number>0</number>
+  </marker-beacon>
 
   <nav-radio>
     <name>nav</name>

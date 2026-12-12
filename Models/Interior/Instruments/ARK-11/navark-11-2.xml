@@ -550,7 +550,8 @@
 	if ( getprop("an24/ARK-11/mem2/fixp") == 0.0 and getprop("an24/ARK-11/panelpower2_27V") == 1.0 ) {
 	interpolate("an24/ARK-11/mem2/fixp", 1.0, 0.1 );
 	var pressed = getprop("an24/ARK-11/mem2/fixpressed");
-	setprop("an24/ARK-11/mem2/animfix" ~ pressed ~ "", 0.0 );
+	settimer(func {interpolate("an24/ARK-11/mem2/animfix" ~ pressed ~ "", 0.0, 0.1 );},0.1);
+#	setprop("an24/ARK-11/mem2/animfix" ~ pressed ~ "", 0.0 );
 	}
 	else {
 	interpolate("an24/ARK-11/mem2/fixp", 1.0, 0.1 );
