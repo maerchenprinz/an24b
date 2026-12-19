@@ -1490,8 +1490,8 @@
   <object-name>NLG_Wheels</object-name>
   <property>gear/gear[0]/position-norm</property>
   <interpolation>
-    <entry><ind>0.0</ind><dep>274</dep></entry>
-    <entry><ind>0.2</ind><dep>274</dep></entry>
+    <entry><ind>0.0</ind><dep>270</dep></entry>
+    <entry><ind>0.2</ind><dep>270</dep></entry>
     <entry><ind>0.8</ind><dep>360</dep></entry>
     <entry><ind>1.0</ind><dep>360</dep></entry>
   </interpolation>

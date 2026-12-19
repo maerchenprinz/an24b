@@ -533,7 +533,7 @@
         setprop("an24/AZS/sw0306", 1.0 );
         setprop("an24/AZS/sw0308", 1.0 );
         setprop("an24/AZS/sw0309", 1.0 );
-        setprop("an24/AZS/sw0310", 1.0 );
+#       setprop("an24/AZS/sw0310", 1.0 );
         setprop("an24/AZS/sw0312", 1.0 );
         setprop("an24/AZS/sw0313", 1.0 );
         setprop("an24/AZS/sw0314", 1.0 );
@@ -705,16 +705,11 @@
      </marker>
    <condition>
     <equals>
-     <property>an24/Electrics/PO-750</property>
+     <property>an24/Electrical_Panel/sw_po-750</property>
      <value>1.0</value>
     </equals>
    </condition>
    <!---->
-    <binding>
-     <command>property-assign</command>
-      <property>an24/Electrics/PO-750</property>
-      <value>1.0</value>
-    </binding>
     <binding>
      <command>property-assign</command>
       <property>an24/Electrical_Panel/sw_po-750</property>
@@ -734,19 +729,19 @@
    <condition>
     <equals>
      <property>an24/AC_Panel/sw_PO-750_earth-air</property>
-     <value>0.0</value>
+     <value>1.0</value>
     </equals>
    </condition>
    <!---->
     <binding>
      <command>property-assign</command>
       <property>an24/AC_Panel/cvr_PO-750_earth-air</property>
-      <value>0.0</value>
+      <value>1.0</value>
     </binding>
     <binding>
      <command>nasal</command>
       <script>
-	interpolate("an24/AC_Panel/sw_PO-750_earth-air", 0.0, 0.5, 1.0, 0.1 );
+	interpolate("an24/AC_Panel/sw_PO-750_earth-air", 1.0, 0.1);
       </script>
     </binding>
   </item>
@@ -768,7 +763,7 @@
     </equals>
     <greater-than>
      <property>an24/R-802/kn_volume-1</property>
-     <value>0.5</value>
+     <value>0.1</value>
     </greater-than>
    </and>
    </condition>
@@ -781,7 +776,7 @@
     <binding>
      <command>property-assign</command>
       <property>an24/R-802/kn_volume-1</property>
-      <value>1-0</value>
+      <value>1.0</value>
     </binding>
   </item>
 
@@ -836,7 +831,7 @@
     </equals>
     <greater-than>
      <property>an24/R-802/kn_volume-2</property>
-     <value>0.5</value>
+     <value>0.1</value>
     </greater-than>
    </and>
    </condition>
@@ -849,7 +844,7 @@
     <binding>
      <command>property-assign</command>
       <property>an24/R-802/kn_volume-2</property>
-      <value>1-0</value>
+      <value>1.0</value>
     </binding>
   </item>
 
@@ -865,11 +860,11 @@
    <condition>
    <and>
     <greater-than>
-     <property>an24/SPU-7/general_viewnr8</property>
+     <property>an24/SPU-7/general_viewnr101</property>
      <value>0.5</value>
     </greater-than>
     <greater-than>
-     <property>an24/SPU-7/listen_viewnr8</property>
+     <property>an24/SPU-7/listen_viewnr101</property>
      <value>0.1</value>
     </greater-than>
    </and>
@@ -877,12 +872,12 @@
    <!---->
     <binding>
      <command>property-assign</command>
-      <property>an24/SPU-7/general_viewnr8</property>
+      <property>an24/SPU-7/general_viewnr101</property>
       <value>1.0</value>
     </binding>
     <binding>
      <command>property-assign</command>
-      <property>an24/SPU-7/listen_viewnr8</property>
+      <property>an24/SPU-7/listen_viewnr101</property>
       <value>0.25</value>
     </binding>
   </item>
@@ -1078,27 +1073,16 @@
       <scale>2.8678</scale>
      </marker>
    <condition>
-    <and>
     <equals>
-     <property>fdm/jsbsim/fcs/prop-governor[0]/min-blade-angle</property>
-     <value>8.0</value>
+     <property>fdm/jsbsim/fcs/prop-gov_sw_proplock</property>
+     <value>0.0</value>
     </equals>
-    <equals>
-     <property>fdm/jsbsim/fcs/prop-governor[1]/min-blade-angle</property>
-     <value>8.0</value>
-    </equals>
-    </and>
    </condition>
    <!---->
     <binding>
      <command>property-assign</command>
-      <property>fdm/jsbsim/fcs/prop-governor[0]/min-blade-angle</property>
-      <value>8.0</value>
-    </binding>
-    <binding>
-     <command>property-assign</command>
-      <property>fdm/jsbsim/fcs/prop-governor[1]/min-blade-angle</property>
-      <value>8.0</value>
+      <property>fdm/jsbsim/fcs/prop-gov_sw_proplock</property>
+      <value>0.0</value>
     </binding>
   </item>
 
@@ -1113,24 +1097,24 @@
      </marker>
    <condition>
    <and>
-    <equals>
-     <property>controls/engines[0]/engine/throttle</property>
-     <value>0.0</value>
-    </equals>
-    <equals>
-     <property>controls/engines[1]/engine/throttle</property>
-     <value>0.0</value>
-    </equals>
+    <less-than>
+     <property>controls/engines/engine[0]/throttle-uprt-lever-force</property>
+     <value>0.1</value>
+    </less-than>
+    <less-than>
+     <property>controls/engines/engine[1]/throttle-uprt-lever-force</property>
+     <value>0.1</value>
+    </less-than>
    </and>
    </condition>
     <binding>
      <command>property-assign</command>
-      <property>controls/engines[0]/engine/throttle</property>
+      <property>controls/engines/engine[0]/throttle-uprt-lever-force</property>
       <value>0.0</value>
     </binding>
     <binding>
      <command>property-assign</command>
-      <property>controls/engines[1]/engine/throttle</property>
+      <property>controls/engines/engine[1]/throttle-uprt-lever-force</property>
       <value>0.0</value>
     </binding>
   </item>
@@ -1208,6 +1192,28 @@
       <z-m>1.3347</z-m>
       <scale>5.0496</scale>
      </marker>
+   <condition>
+    <and>
+     <equals>
+      <property>an24/Start-Panel/prt-24_l_sw</property>
+      <value>1.0</value>
+     </equals>
+     <equals>
+      <property>an24/Start-Panel/prt-24_r_sw</property>
+      <value>1.0</value>
+     </equals>
+    </and>
+   </condition>
+    <binding>
+     <command>property-assign</command>
+      <property>an24/Start-Panel/prt-24_l_sw</property>
+      <value>1.0</value>
+    </binding>
+    <binding>
+     <command>property-assign</command>
+      <property>an24/Start-Panel/prt-24_r_sw</property>
+      <value>1.0</value>
+    </binding>
   </item>
 
   <item>

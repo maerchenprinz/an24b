@@ -27,8 +27,8 @@
      <command>nasal</command>
       <script>
 	interpolate("an24/Electrical_Panel/btn_add_go16l", 1.0, 0.1 );
-	sound.pushbutton("big", 3.9, 0.5, 0.6, 0.1, 0.1);
-	if ( getprop("an24/Electrics/AC_Gen_GO16l_V") > 110 and getprop("an24/Electrical_Panel/sw_go16l") == 1.0 ) {
+#	sound.pushbutton("big", 3.9, 0.5, 0.6, 0.1, 0.1);
+	if ( getprop("an24/Electrics/AC_Gen_GO16l_V") > 105 and getprop("an24/Electrical_Panel/sw_go16l") == 1.0 ) {
 	setprop("an24/Electrical_Panel/add_go16l", 1 );
 	}
       </script>
@@ -38,7 +38,7 @@
      <command>nasal</command>
       <script>
 	interpolate("an24/Electrical_Panel/btn_add_go16l", 0.0, 0.1 );
-	sound.pushbutton("big", 3.9, 0.5, 0.6, 0.1, 0.0);
+#	sound.pushbutton("big", 3.9, 0.5, 0.6, 0.1, 0.0);
       </script>
     </binding>
     </mod-up>

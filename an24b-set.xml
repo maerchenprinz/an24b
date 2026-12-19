@@ -1081,6 +1081,7 @@ Vref for less than 19 t: 200 km/h (flaps 38)
  <fdm>
   <jsbsim>
    <fcs>
+    <prop-gov_sw_proplock type="float">0.0</prop-gov_sw_proplock>
     <realism>
      <auto_steer_mode type="int">0</auto_steer_mode>
      <disable_sp-50_offset type="int">1</disable_sp-50_offset>
