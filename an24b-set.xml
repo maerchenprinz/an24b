@@ -1644,7 +1644,7 @@ Vref for less than 19 t: 200 km/h (flaps 38)
   <sw0415 type="double">1.0</sw0415>
   <sw0416 type="double">1.0</sw0416>
   <sw0417 type="double">1.0</sw0417>
-  <sw0418 type="double">0.0</sw0418>
+  <sw0418 type="double">1.0</sw0418>
 
   <sw0504 type="double">1.0</sw0504>
   <sw0505 type="double">1.0</sw0505>
@@ -2094,7 +2094,7 @@ Vref for less than 19 t: 200 km/h (flaps 38)
   </SPU-7>
 
   <SRO-2>
-   <code_nr type="int">1</code_nr>
+   <code_nr type="int">5</code_nr>
   </SRO-2>
 
   <Start-Panel>
